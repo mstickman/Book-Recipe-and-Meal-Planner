@@ -1,0 +1,24 @@
+{
+  "name": "v2d.damir",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "meal",
+    "planner"
+  ],
+  "homepage": "https://github.com/mstickman/Book-Recipe-and-Meal-Planner#readme",
+  "bugs": {
+    "url": "https://github.com/mstickman/Book-Recipe-and-Meal-Planner/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mstickman/Book-Recipe-and-Meal-Planner.git"
+  },
+  "license": "ISC",
+  "author": "damir",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
