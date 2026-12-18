@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": "24e40eec-2496-4a1f-8cb7-7c61dedc9624",
+    "input": {
+      "sex": "male",
+      "age": 30,
+      "weight": 80,
+      "height": 180,
+      "activity": "moderate"
+    },
+    "result": {
+      "bmr": 1780,
+      "dailyNeed": 2759,
+      "targets": {
+        "lose": 2345,
+        "keep": 2759,
+        "gain": 3035
+      }
+    },
+    "createdAt": "2026-12-10T17:28:22.560Z"
+  },
+  {
+    "id": "00108752-4cff-4f85-a9bd-9feeee0c4405",
+    "input": {
+      "sex": "female",
+      "age": 25,
+      "weight": 60,
+      "height": 165,
+      "activity": "sedentary"
+    },
+    "result": {
+      "bmr": 1345,
+      "dailyNeed": 1614,
+      "targets": {
+        "lose": 1372,
+        "keep": 1614,
+        "gain": 1776
+      }
+    },
+    "createdAt": "2026-12-10T17:32:51.784Z"
+  },
+  {
+    "id": "725b2729-3c25-4bf1-8dfb-16c602ad4563",
+    "input": {
+      "sex": "male",
+      "age": 18,
+      "weight": 134,
+      "height": 150,
+      "activity": "sedentary"
+    },
+    "result": {
+      "bmr": 2193,
+      "dailyNeed": 2631,
+      "targets": {
+        "lose": 2236,
+        "keep": 2631,
+        "gain": 2894
+      }
+    },
+    "createdAt": "2026-12-11T08:30:04.751Z"
+  },
+  {
+    "id": "ed4f6d90-05e5-40d5-b585-fba3553c6c2e",
+    "input": {
+      "sex": "male",
+      "age": 25,
+      "weight": 290,
+      "height": 150,
+      "activity": "sedentary"
+    },
+    "result": {
+      "bmr": 3718,
+      "dailyNeed": 4461,
+      "targets": {
+        "lose": 3792,
+        "keep": 4461,
+        "gain": 4907
+      }
+    },
+    "createdAt": "2026-12-11T08:35:51.995Z"
+  }
+]
