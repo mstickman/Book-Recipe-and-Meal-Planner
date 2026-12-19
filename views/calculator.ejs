@@ -1,0 +1,71 @@
+<%- include('partials/header') %>
+<section class="card">
+  <h1>Daily calorie calculator</h1>
+  <p>Mifflin-St Jeor formula with an activity factor.</p>
+  <% const count = Object.keys(errors).length; %>
+  <% if (count > 0) { %>
+    <div class="alert" role="alert">Please fix <%= count %> <%= count === 1 ? 'error' : 'errors' %> and submit again.</div>
+  <% } %>
+  <form method="get" action="/calculator">
+    <div class="field<%= errors.sex ? ' has-error' : '' %>">
+      <label for="sex">Sex</label>
+      <select id="sex" name="sex" required>
+        <option value="">Choose...</option>
+        <option value="male"<%= values.sex === 'male' ? ' selected' : '' %>>Male</option>
+        <option value="female"<%= values.sex === 'female' ? ' selected' : '' %>>Female</option>
+      </select>
+      <% if (errors.sex) { %><p class="error"><%= errors.sex %></p><% } %>
+    </div>
+
+    <div class="field<%= errors.age ? ' has-error' : '' %>">
+      <label for="age">Age (years)</label>
+      <input type="number" id="age" name="age" value="<%= values.age %>" required min="<%= rules.age.min %>" max="<%= rules.age.max %>" step="1">
+      <% if (errors.age) { %><p class="error"><%= errors.age %></p><% } %>
+    </div>
+
+    <div class="field<%= errors.weight ? ' has-error' : '' %>">
+      <label for="weight">Weight (kg)</label>
+      <input type="number" id="weight" name="weight" value="<%= values.weight %>" required min="<%= rules.weight.min %>" max="<%= rules.weight.max %>" step="0.1">
+      <% if (errors.weight) { %><p class="error"><%= errors.weight %></p><% } %>
+    </div>
+
+    <div class="field<%= errors.height ? ' has-error' : '' %>">
+      <label for="height">Height (cm)</label>
+      <input type="number" id="height" name="height" value="<%= values.height %>" required min="<%= rules.height.min %>" max="<%= rules.height.max %>" step="0.1">
+      <% if (errors.height) { %><p class="error"><%= errors.height %></p><% } %>
+    </div>
+
+    <div class="field<%= errors.activity ? ' has-error' : '' %>">
+      <label for="activity">Activity level</label>
+      <select id="activity" name="activity" required>
+        <option value="">Choose...</option>
+        <% activities.forEach((key) => { %>
+          <option value="<%= key %>"<%= values.activity === key ? ' selected' : '' %>><%= activityLabels[key] %></option>
+        <% }); %>
+      </select>
+      <% if (errors.activity) { %><p class="error"><%= errors.activity %></p><% } %>
+    </div>
+
+    <button type="submit">Calculate</button>
+  </form>
+</section>
+
+<% if (outcome) { %>
+  <section class="card">
+    <h2>Your result</h2>
+    <table>
+      <tr><th>BMR</th><td><%= outcome.result.bmr %> kcal</td></tr>
+      <tr><th>Daily need</th><td><strong><%= outcome.result.dailyNeed %> kcal</strong></td></tr>
+    </table>
+  </section>
+  <h2>Daily targets</h2>
+  <div class="goals">
+    <% goals.forEach((goal) => { %>
+      <div class="goal goal-<%= goal.key %>">
+        <div class="goal-label"><%= goal.label %> (<%= goal.note %>)</div>
+        <div class="goal-value"><%= outcome.result.targets[goal.key] %> kcal</div>
+      </div>
+    <% }); %>
+  </div>
+<% } %>
+<%- include('partials/footer') %>
