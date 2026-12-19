@@ -1,7 +1,7 @@
-const HttpError = require('../lib/http-error');
+const { NotFoundError } = require('../lib/http-error');
 
 function notFound(req, res, next) {
-  next(new HttpError(404, `Cannot ${req.method} ${req.originalUrl}`));
+  next(new NotFoundError(`Cannot ${req.method} ${req.originalUrl}`));
 }
 
 module.exports = notFound;

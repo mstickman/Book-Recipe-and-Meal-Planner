@@ -1,0 +1,133 @@
+[
+  {
+    "id": "07743271-aee1-4709-8b04-ec4c1493162b",
+    "title": "Spaghetti Carbonara",
+    "cuisine": "italian",
+    "cookTimeMin": 25,
+    "servings": 4,
+    "difficulty": "medium",
+    "steps": [
+      "Boil spaghetti in salted water until al dente and keep a cup of the pasta water.",
+      "Fry diced guanciale or bacon until crisp, then turn off the heat.",
+      "Whisk egg yolks with grated pecorino and black pepper.",
+      "Toss hot pasta with the pork, then the egg mixture, adding pasta water until creamy."
+    ],
+    "createdAt": "2026-09-02T10:00:00.000Z",
+    "updatedAt": "2026-09-02T10:00:00.000Z"
+  },
+  {
+    "id": "bffb70e1-60ab-483c-a80c-9295b1b51b95",
+    "title": "Beshbarmak",
+    "cuisine": "kazakh",
+    "cookTimeMin": 180,
+    "servings": 6,
+    "difficulty": "hard",
+    "steps": [
+      "Simmer a large piece of beef or horse meat with onion and bay leaf for about 2 hours.",
+      "Make dough from flour, eggs, water and salt, rest it, roll it thin and cut into squares.",
+      "Cook the dough squares in the strained broth until tender.",
+      "Slice the meat, mix with the pasta and top with onions cooked in broth.",
+      "Serve with a bowl of hot broth (sorpa)."
+    ],
+    "createdAt": "2026-09-03T11:30:00.000Z",
+    "updatedAt": "2026-09-03T11:30:00.000Z"
+  },
+  {
+    "id": "118fd409-4bad-45b6-9f4e-e37501d37855",
+    "title": "Chicken Teriyaki",
+    "cuisine": "japanese",
+    "cookTimeMin": 30,
+    "servings": 3,
+    "difficulty": "easy",
+    "steps": [
+      "Mix soy sauce, mirin, sake and sugar for the sauce.",
+      "Pan-fry chicken thighs skin side down until golden, then flip.",
+      "Pour in the sauce and simmer until it thickens and glazes the chicken.",
+      "Slice and serve with steamed rice."
+    ],
+    "createdAt": "2026-09-05T09:15:00.000Z",
+    "updatedAt": "2026-09-05T09:15:00.000Z"
+  },
+  {
+    "id": "264c8977-ab0c-48e5-8134-6f32b05d8629",
+    "title": "Beef Tacos",
+    "cuisine": "mexican",
+    "cookTimeMin": 40,
+    "servings": 4,
+    "difficulty": "easy",
+    "steps": [
+      "Brown minced beef with chopped onion and garlic.",
+      "Add cumin, paprika, chili and a little tomato paste, then simmer for 10 minutes.",
+      "Warm the tortillas in a dry pan.",
+      "Fill with beef, lettuce, tomato, cheese and a spoon of salsa."
+    ],
+    "createdAt": "2026-09-07T18:40:00.000Z",
+    "updatedAt": "2026-09-07T18:40:00.000Z"
+  },
+  {
+    "id": "11eac8a4-c5c2-411c-8173-3bd8291c18cf",
+    "title": "Ratatouille",
+    "cuisine": "french",
+    "cookTimeMin": 75,
+    "servings": 4,
+    "difficulty": "medium",
+    "steps": [
+      "Dice eggplant, zucchini, peppers and tomatoes into similar-sized pieces.",
+      "Saute onion and garlic in olive oil, then cook each vegetable separately until lightly browned.",
+      "Combine everything in one pot with thyme and simmer gently for 30 minutes.",
+      "Season and serve warm or at room temperature."
+    ],
+    "createdAt": "2026-09-10T12:00:00.000Z",
+    "updatedAt": "2026-09-10T12:00:00.000Z"
+  },
+  {
+    "id": "cd8a793e-939b-4d23-ad51-59584a2681ef",
+    "title": "Chicken Tikka Masala",
+    "cuisine": "indian",
+    "cookTimeMin": 60,
+    "servings": 4,
+    "difficulty": "medium",
+    "steps": [
+      "Marinate chicken pieces in yogurt, garam masala, turmeric and lemon juice for at least 30 minutes.",
+      "Grill or pan-fry the chicken until charred at the edges.",
+      "Cook onion, garlic and ginger, add tomato puree and spices, then stir in cream.",
+      "Add the chicken to the sauce and simmer for 10 minutes.",
+      "Serve with basmati rice or naan."
+    ],
+    "createdAt": "2026-09-12T16:20:00.000Z",
+    "updatedAt": "2026-09-12T16:20:00.000Z"
+  },
+  {
+    "id": "1359b864-ade6-420c-98f3-f2c2e974dfed",
+    "title": "Classic Pancakes",
+    "cuisine": "american",
+    "cookTimeMin": 20,
+    "servings": 4,
+    "difficulty": "easy",
+    "steps": [
+      "Whisk flour, sugar, baking powder and a pinch of salt.",
+      "Mix milk, egg and melted butter, then combine with the dry ingredients without overmixing.",
+      "Cook ladlefuls of batter on a buttered pan until bubbles form, then flip.",
+      "Stack and serve with maple syrup and berries."
+    ],
+    "createdAt": "2026-09-14T08:05:00.000Z",
+    "updatedAt": "2026-09-14T08:05:00.000Z"
+  },
+  {
+    "id": "4bbd9c27-a21b-46dd-a191-1624a0fcaf86",
+    "title": "Kazakh Plov",
+    "cuisine": "kazakh",
+    "cookTimeMin": 90,
+    "servings": 6,
+    "difficulty": "medium",
+    "steps": [
+      "Heat oil in a cast-iron pot and brown cubed lamb with sliced onion.",
+      "Add grated carrots and cook until soft, then add cumin and barberries.",
+      "Layer washed rice on top, pour in hot water just above the rice and add whole garlic.",
+      "Cover and cook on low heat until the rice is done.",
+      "Recipe tested by YOUR FULL NAME (student ID YOUR STUDENT ID)."
+    ],
+    "createdAt": "2026-09-16T19:45:00.000Z",
+    "updatedAt": "2026-09-16T19:45:00.000Z"
+  }
+]
