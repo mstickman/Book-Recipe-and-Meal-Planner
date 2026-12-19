@@ -1,0 +1,86 @@
+<%- include('../partials/header') %>
+<% if (message) { %>
+  <div class="message" role="status"><%= message %></div>
+<% } %>
+<section class="card">
+  <div class="title-row">
+    <h1>Recipes</h1>
+    <a class="button" href="/recipes/new">New recipe</a>
+  </div>
+
+  <form class="filters" method="get" action="/recipes">
+    <div class="field">
+      <label for="q">Search</label>
+      <input type="search" id="q" name="q" value="<%= selected.q %>" maxlength="100" placeholder="Title or step text">
+    </div>
+    <div class="field">
+      <label for="cuisine">Cuisine</label>
+      <select id="cuisine" name="cuisine">
+        <option value="">All</option>
+        <% cuisines.forEach((value) => { %>
+          <option value="<%= value %>"<%= selected.cuisine === value ? ' selected' : '' %>><%= value %></option>
+        <% }); %>
+      </select>
+    </div>
+    <div class="field">
+      <label for="difficulty">Difficulty</label>
+      <select id="difficulty" name="difficulty">
+        <option value="">All</option>
+        <% difficulties.forEach((value) => { %>
+          <option value="<%= value %>"<%= selected.difficulty === value ? ' selected' : '' %>><%= value %></option>
+        <% }); %>
+      </select>
+    </div>
+    <div class="field">
+      <label for="sort">Sort by</label>
+      <select id="sort" name="sort">
+        <% sortFields.forEach((field) => { %>
+          <option value="<%= field.value %>"<%= selected.sort === field.value ? ' selected' : '' %>><%= field.label %></option>
+        <% }); %>
+      </select>
+    </div>
+    <div class="field">
+      <label for="order">Order</label>
+      <select id="order" name="order">
+        <% orders.forEach((value) => { %>
+          <option value="<%= value %>"<%= selected.order === value ? ' selected' : '' %>><%= value === 'asc' ? 'Ascending' : 'Descending' %></option>
+        <% }); %>
+      </select>
+    </div>
+    <div class="filter-buttons">
+      <button type="submit">Apply</button>
+      <a href="/recipes">Reset</a>
+    </div>
+  </form>
+
+  <p class="meta">Found: <%= recipes.length %></p>
+  <% if (recipes.length === 0) { %>
+    <p>No recipes match your search.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Cuisine</th>
+            <th>Difficulty</th>
+            <th>Time</th>
+            <th>Servings</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% recipes.forEach((recipe) => { %>
+            <tr>
+              <td><a href="/recipes/<%= recipe.id %>"><%= recipe.title %></a></td>
+              <td><%= recipe.cuisine %></td>
+              <td><span class="badge badge-<%= recipe.difficulty %>"><%= recipe.difficulty %></span></td>
+              <td><%= recipe.cookTimeMin %> min</td>
+              <td><%= recipe.servings %></td>
+            </tr>
+          <% }); %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</section>
+<%- include('../partials/footer') %>

@@ -1,5 +1,6 @@
 const repository = require('../models/recipes.repository');
 const { NotFoundError, ConflictError } = require('../lib/http-error');
+const { DEFAULT_SORT, DEFAULT_ORDER } = require('../lib/recipe-schema');
 
 function titleKey(title) {
   return title.trim().toLowerCase();
@@ -14,8 +15,30 @@ async function assertTitleIsFree(title, exceptId) {
   }
 }
 
-function getAll() {
-  return repository.findAll();
+function matchesText(recipe, needle) {
+  return recipe.title.toLowerCase().includes(needle)
+    || recipe.steps.some((step) => step.toLowerCase().includes(needle));
+}
+
+function compareValues(a, b) {
+  if (typeof a === 'number' && typeof b === 'number') {
+    return a - b;
+  }
+  return String(a).localeCompare(String(b), 'en', { sensitivity: 'base' });
+}
+
+async function list({ q, cuisine, difficulty, sort = DEFAULT_SORT, order = DEFAULT_ORDER } = {}) {
+  const all = await repository.findAll();
+  const needle = q ? q.toLowerCase() : null;
+
+  const filtered = all.filter((recipe) => (
+    (needle === null || matchesText(recipe, needle))
+    && (!cuisine || recipe.cuisine === cuisine)
+    && (!difficulty || recipe.difficulty === difficulty)
+  ));
+
+  const direction = order === 'desc' ? -1 : 1;
+  return filtered.sort((a, b) => direction * compareValues(a[sort], b[sort]));
 }
 
 async function getById(id) {
@@ -42,4 +65,4 @@ async function remove(id) {
   await repository.remove(id);
 }
 
-module.exports = { getAll, getById, create, update, remove };
+module.exports = { list, getById, create, update, remove };
